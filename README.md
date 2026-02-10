@@ -4,8 +4,3 @@
 </p>
 <p align="center">
  <i>Take a look at my repositories and let's get in touch!</i
-                                                            
-![yugalkaushik](https://raw.githubusercontent.com/yugalkaushik/yugalkaushik/main/bottom_header.svg)
-
-
-
