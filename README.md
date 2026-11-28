@@ -6,9 +6,11 @@ Software engineer working mainly on backend systems in TypeScript and Java. Open
 
 **Joplin** &nbsp;·&nbsp; Google Summer of Code 2026  
 Built [Note Graph](https://github.com/joplin/plugin-note-graph), a plugin that maps a vault by how notes relate rather than where they are filed. Notes connect through links, tags and embedding similarity, Louvain clustering groups them, and layout runs off the UI thread so large vaults stay smooth.  
+<sub>TypeScript &nbsp;·&nbsp; Cytoscape.js &nbsp;·&nbsp; SQLite &nbsp;·&nbsp; Embeddings &nbsp;·&nbsp; Graph clustering</sub>
 
 **Processing Foundation** &nbsp;·&nbsp; Software Grantee 2026  
 Worked on the [p5.js Web Editor](https://github.com/processing/p5.js-web-editor): hardened the S3 asset pipeline, reviewed pull requests for the TypeScript migration, and remediated a high-severity security advisory.  
+<sub>TypeScript &nbsp;·&nbsp; React &nbsp;·&nbsp; Express &nbsp;·&nbsp; MongoDB &nbsp;·&nbsp; AWS S3 &nbsp;·&nbsp; Security</sub>
 
 ### Toolkit
 
@@ -29,4 +31,4 @@ Worked on the [p5.js Web Editor](https://github.com/processing/p5.js-web-editor)
 
 ---
 
-<sub>[yugalkaushik.is-a.dev](https://yugalkaushik.is-a.dev) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/yugalkaushik) &nbsp;·&nbsp; [yugalkaushikdev@gmail.com](mailto:yugalkaushikdev@gmail.com)</sub>
+<sub>[yugalkaushik's portfolio](https://yugalkaushik.is-a.dev) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/yugalkaushik) &nbsp;·&nbsp; [yugalkaushikdev@gmail.com](mailto:yugalkaushikdev@gmail.com)</sub>
