@@ -6,11 +6,9 @@ Software engineer working mainly on backend systems in TypeScript and Java. Open
 
 **Joplin** &nbsp;·&nbsp; Google Summer of Code 2026  
 Built [Note Graph](https://github.com/joplin/plugin-note-graph), a plugin that maps a vault by how notes relate rather than where they are filed. Notes connect through links, tags and embedding similarity, Louvain clustering groups them, and layout runs off the UI thread so large vaults stay smooth.  
-<sub>22 merged PRs &nbsp;·&nbsp; 455 tests &nbsp;·&nbsp; TypeScript, Cytoscape.js, SQLite</sub>
 
 **Processing Foundation** &nbsp;·&nbsp; Software Grantee 2026  
 Worked on the [p5.js Web Editor](https://github.com/processing/p5.js-web-editor): hardened the S3 asset pipeline, reviewed pull requests for the TypeScript migration, and remediated a high-severity security advisory.  
-<sub>10 merged PRs &nbsp;·&nbsp; 45 reviews &nbsp;·&nbsp; GHSA-hm6r-hc6w-h8xh</sub>
 
 ### Toolkit
 
